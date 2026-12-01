@@ -1,0 +1,6 @@
+title: "Google Interview Questions: SWE Coding Patterns, Process and Prep (2027 Guide)"
+description: "Google interview questions for software engineers: coding patterns frequently reported in public Google SWE interviews, LeetCode links with approach notes, tested Python solutions, the 2026 hiring process, Gemini interview pilot, system design and Googleyness prep."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
